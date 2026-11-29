@@ -2,7 +2,7 @@
 
 A timetable-driven map of Istanbul rail. It covers Marmaray and all 20 Metro İstanbul metro, tram, funicular and cable-car lines, and adds Metrobüs to journey planning. Rayda reconstructs every train from published timetables and inter-station run times. The result is a fast, installable dashboard with animated trains, station departure boards, and a journey planner with transfers.
 
-**Open the app → [rayda.omerdikyol.com](https://rayda.omerdikyol.com)**
+**Open the app → [rayda.dikyol.dev](https://rayda.dikyol.dev)**
 
 ![Rayda desktop](docs/rayda-desktop.png)
 
@@ -54,7 +54,7 @@ npm run preview    # preview the production build
 
 No access token or API key is required.
 
-The app is served from the root of [rayda.omerdikyol.com](https://rayda.omerdikyol.com) (GitHub Pages with a custom domain, `public/CNAME`).
+The app is served from the root of [rayda.dikyol.dev](https://rayda.dikyol.dev) (GitHub Pages with a custom domain, `public/CNAME`).
 
 ### Tech stack
 
