@@ -1,6 +1,6 @@
 # Rayda
 
-Timetable-driven simulation of Istanbul rail: Marmaray, every Metro İstanbul line in the IMM GTFS feed, and the Metrobüs corridor for journeys. No real-time feed and no backend: all data ships with the bundle. Live at rayda.dikyol.dev (GitHub Pages, `npm run deploy`).
+Timetable-driven simulation of Istanbul rail: Marmaray, every Metro İstanbul line in the IMM GTFS feed, and the Metrobüs corridor for journeys. No real-time feed and no backend: all data ships with the bundle. Live at rayda.dikyol.dev: a push to `main` deploys it through GitHub Actions.
 
 Checks: `npm test` (engine smoke checks, `scripts/check.ts`), `npm run typecheck`, `npm run lint`.
 
